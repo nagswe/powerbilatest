@@ -1,0 +1,8 @@
+# create s3 bucket using cloud formation
+
+Resources:
+  S3Bucket:
+    Type: 'AWS::S3::Bucket'
+    DeletionPolicy: Retain
+    Properties:
+      BucketName: john6281
